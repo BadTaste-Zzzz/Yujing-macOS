@@ -1,0 +1,10 @@
+.build/
+.DS_Store
+.env
+.env.*
+Access.dat
+*.app/
+*.pkg
+*.dmg
+*.zip
+*密码*.txt
